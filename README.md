@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/aurora.svg" width="100%" alt="Aakash SK — Cybersecurity, AI and Software Systems"/>
+<img src="./assets/olive-terminal.svg" width="100%" alt="Aakash SK — Cybersecurity, AI and Software Systems"/>
 
 <a href="https://github.com/Aakash-SK-16?tab=repositories"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/aakash-sk-0a5608328/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>

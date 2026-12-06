@@ -1,0 +1,609 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="320"
+     viewBox="0 0 1200 320"
+     role="img"
+     aria-label="Aakash SK">
+
+<title>Aakash SK — Developer Profile</title>
+
+<desc>
+Animated Montserrat typography and rotating
+technical interests inside an olive-black terminal.
+</desc>
+
+<defs>
+
+    <linearGradient id="background"
+        x1="0%" y1="0%" x2="100%" y2="100%">
+
+        <stop offset="0%" stop-color="#080A08"/>
+        <stop offset="48%" stop-color="#222A18"/>
+        <stop offset="100%" stop-color="#090C08"/>
+
+    </linearGradient>
+
+    <radialGradient id="ambient">
+
+        <stop offset="0%"
+              stop-color="#74893D"
+              stop-opacity=".36"/>
+
+        <stop offset="100%"
+              stop-color="#74893D"
+              stop-opacity="0"/>
+
+    </radialGradient>
+
+    <linearGradient id="metallic"
+        gradientUnits="userSpaceOnUse"
+        x1="0" y1="0"
+        x2="480" y2="0">
+
+        <stop offset="0%" stop-color="#A3B378"/>
+        <stop offset="30%" stop-color="#C1CE98"/>
+        <stop offset="50%" stop-color="#F5F5DF"/>
+        <stop offset="70%" stop-color="#D9E2B5"/>
+        <stop offset="100%" stop-color="#A3B378"/>
+
+        <animateTransform
+            attributeName="gradientTransform"
+            type="translate"
+            values="-480 0;1200 0;1200 0;-480 0"
+            keyTimes="0;0.55;0.8;1"
+            dur="10s"
+            repeatCount="indefinite"/>
+
+    </linearGradient>
+
+    <linearGradient id="underline">
+
+        <stop stop-color="#566838"
+              stop-opacity="0"/>
+
+        <stop offset="50%"
+              stop-color="#CAD8A3"/>
+
+        <stop offset="100%"
+              stop-color="#566838"
+              stop-opacity="0"/>
+
+    </linearGradient>
+
+    <pattern id="dots"
+             width="25"
+             height="25"
+             patternUnits="userSpaceOnUse">
+
+        <circle cx="2"
+                cy="2"
+                r=".9"
+                fill="#A3B18A"
+                opacity=".13"/>
+
+    </pattern>
+
+    <clipPath id="boundary">
+
+        <rect width="1200"
+              height="320"
+              rx="16"/>
+
+    </clipPath>
+
+
+    <clipPath id="command-0">
+        <rect class="typing"
+              x="360.0"
+              y="194"
+              width="480"
+              height="36"
+              style="transform-origin:360.0px 0px;animation-delay:0s"/>
+    </clipPath>
+
+
+    <clipPath id="command-1">
+        <rect class="typing"
+              x="420.0"
+              y="194"
+              width="360"
+              height="36"
+              style="transform-origin:420.0px 0px;animation-delay:-18s"/>
+    </clipPath>
+
+
+    <clipPath id="command-2">
+        <rect class="typing"
+              x="336.0"
+              y="194"
+              width="528"
+              height="36"
+              style="transform-origin:336.0px 0px;animation-delay:-12s"/>
+    </clipPath>
+
+
+    <clipPath id="command-3">
+        <rect class="typing"
+              x="354.0"
+              y="194"
+              width="492"
+              height="36"
+              style="transform-origin:354.0px 0px;animation-delay:-6s"/>
+    </clipPath>
+
+
+</defs>
+
+<style>
+
+    /* Sequential entrance for the name */
+
+    .letter {
+        animation: arrive .85s
+            cubic-bezier(.16,1,.3,1) both;
+    }
+
+    @keyframes arrive {
+
+        0% {
+            opacity: 0;
+            transform: translateY(15px);
+        }
+
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    }
+
+    /* Slow background movement */
+
+    .ambient {
+        animation: drift 15s
+            ease-in-out infinite alternate;
+    }
+
+    @keyframes drift {
+
+        from {
+            transform: translateX(-120px);
+        }
+
+        to {
+            transform: translateX(100px);
+        }
+
+    }
+
+    .contours {
+        animation: wave 12s
+            ease-in-out infinite alternate;
+    }
+
+    @keyframes wave {
+
+        from {
+            transform: translateY(0);
+        }
+
+        to {
+            transform: translateY(14px);
+        }
+
+    }
+
+    /* Rotating technical interests */
+
+    .command {
+        opacity: 0;
+        animation: commandCycle 24s
+            linear infinite;
+    }
+
+    .command.first {
+        opacity: 1;
+    }
+
+    @keyframes commandCycle {
+
+        0%, 22% {
+            opacity: 1;
+        }
+
+        24%, 100% {
+            opacity: 0;
+        }
+
+    }
+
+    /* Terminal typing effect */
+
+    .typing {
+        transform-box: view-box;
+        animation: typeCommand 24s
+            linear infinite;
+    }
+
+    @keyframes typeCommand {
+
+        0% {
+            transform: scaleX(0);
+            animation-timing-function: steps(40,end);
+        }
+
+        10%, 24% {
+            transform: scaleX(1);
+        }
+
+        25%, 100% {
+            transform: scaleX(0);
+        }
+
+    }
+
+    /* Minimal animated underline */
+
+    .underline {
+        animation: underlineIn 2s ease-out both;
+        transform-origin: 600px 0px;
+    }
+
+    @keyframes underlineIn {
+
+        from {
+            opacity: 0;
+            transform: scaleX(0);
+        }
+
+        to {
+            opacity: 1;
+            transform: scaleX(1);
+        }
+
+    }
+
+    .cursor {
+        animation: blink 1.4s steps(1) infinite;
+    }
+
+    @keyframes blink {
+
+        50% {
+            opacity: 0;
+        }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        * {
+            animation: none !important;
+        }
+
+        .letter {
+            fill: #C1CE98;
+        }
+
+        .command {
+            opacity: 0;
+        }
+
+        .command.first {
+            opacity: 1;
+        }
+
+    }
+
+</style>
+
+<g clip-path="url(#boundary)">
+
+    <!-- Black and olive background -->
+
+    <rect width="1200"
+          height="320"
+          fill="url(#background)"/>
+
+    <ellipse class="ambient"
+             cx="850"
+             cy="120"
+             rx="520"
+             ry="250"
+             fill="url(#ambient)"/>
+
+    <rect width="1200"
+          height="320"
+          fill="url(#dots)"/>
+
+    <g class="contours">
+
+    <path d="M-100 225
+             C220 370,
+              700 75,
+              1300 185"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.070"/>
+
+
+    <path d="M-100 237
+             C220 382,
+              700 87,
+              1300 197"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.083"/>
+
+
+    <path d="M-100 249
+             C220 394,
+              700 99,
+              1300 209"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.096"/>
+
+
+    <path d="M-100 261
+             C220 406,
+              700 111,
+              1300 221"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.109"/>
+
+
+    <path d="M-100 273
+             C220 418,
+              700 123,
+              1300 233"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.122"/>
+
+
+    <path d="M-100 285
+             C220 430,
+              700 135,
+              1300 245"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.135"/>
+
+
+    <path d="M-100 297
+             C220 442,
+              700 147,
+              1300 257"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.148"/>
+
+
+    <path d="M-100 309
+             C220 454,
+              700 159,
+              1300 269"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.161"/>
+
+
+    <path d="M-100 321
+             C220 466,
+              700 171,
+              1300 281"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.174"/>
+
+
+    <path d="M-100 333
+             C220 478,
+              700 183,
+              1300 293"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.187"/>
+
+
+    <path d="M-100 345
+             C220 490,
+              700 195,
+              1300 305"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.200"/>
+
+
+    <path d="M-100 357
+             C220 502,
+              700 207,
+              1300 317"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.213"/>
+
+
+    <path d="M-100 369
+             C220 514,
+              700 219,
+              1300 329"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.226"/>
+
+
+    <path d="M-100 381
+             C220 526,
+              700 231,
+              1300 341"
+          fill="none"
+          stroke="#9CAC67"
+          stroke-width="1"
+          opacity="0.239"/>
+
+    </g>
+
+    <!-- Original macOS terminal bar -->
+
+    <rect width="1200"
+          height="40"
+          fill="#090B08"
+          opacity=".90"/>
+
+    <path d="M0 40H1200"
+          stroke="#39422B"
+          stroke-width="1"/>
+
+    <circle cx="23"
+            cy="20"
+            r="5.5"
+            fill="#FF5F57"/>
+
+    <circle cx="42"
+            cy="20"
+            r="5.5"
+            fill="#FEBC2E"/>
+
+    <circle cx="61"
+            cy="20"
+            r="5.5"
+            fill="#28C840"/>
+
+    <text x="600"
+          y="25"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="14"
+          fill="#9DA88B">localhost:~/aakash</text>
+
+    <text x="1175"
+          y="25"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="13"
+          fill="#9DA88B">zsh</text>
+
+    <!-- Animated Montserrat name -->
+
+    <g>
+        <path class="letter" style="animation-delay:0.15s" d="M296.4702098417516 148.0 325.1773409928463 83.6H339.915280294819L368.67792456102325 148.0H353.1135508345979L329.4903819640148 91.18385735963582H335.400778668979L311.7776097983959 148.0ZM310.88265900715373 134.22239670496424 314.792778668979 122.91241968350315H347.9696180359853L351.93525081292006 134.22239670496424Z" fill="url(#metallic)"/>
+<path class="letter" style="animation-delay:0.27s" d="M371.9422098417516 148.0 400.6493409928463 83.6H415.387280294819L444.1499245610232 148.0H428.5855508345979L404.96238196401475 91.18385735963582H410.872778668979L387.24960979839585 148.0ZM386.3546590071537 134.22239670496424 390.264778668979 122.91241968350315H423.4416180359853L427.40725081292004 134.22239670496424Z" fill="url(#metallic)"/>
+<path class="letter" style="animation-delay:0.39s" d="M469.2106212876653 133.25627704313897 468.4032130934316 116.08985085627575 499.24176067634943 83.6H515.8355950574463L488.0484639063516 113.48097376978106L479.71584261868634 122.31164751788424ZM455.90506394970737 148.0V83.6H470.69851636678953V148.0ZM500.0014836332105 148.0 477.0525393453284 119.97829178408844 486.854029481899 109.34880164751789 517.4011606329937 148.0Z" fill="url(#metallic)"/>
+<path class="letter" style="animation-delay:0.51s" d="M520.4942098417516 148.0 549.2013409928463 83.6H563.939280294819L592.7019245610232 148.0H577.137550834598L553.5143819640148 91.18385735963582H559.424778668979L535.8016097983959 148.0ZM534.9066590071537 134.22239670496424 538.816778668979 122.91241968350315H571.9936180359853L575.95925081292 134.22239670496424Z" fill="url(#metallic)"/>
+<path class="letter" style="animation-delay:0.63s" d="M625.6378950791243 149.0834081942337Q617.9304868848906 149.0834081942337 610.8305918057663 147.02135573379582Q603.7306967266421 144.9593032733579 599.4098278777368 141.68222458270105L604.4588688489052 130.41030002167787Q608.55925081292 133.35586559722523 614.2450073704747 135.2434311727726Q619.9307639280295 137.13099674831997 625.7108688489053 137.13099674831997Q630.1711836115327 137.13099674831997 632.881150010839 136.24513526988943Q635.5911164101452 135.35927379145892 636.863221331021 133.80009017992631Q638.1353262518968 132.24090656839368 638.1353262518968 130.2486967266421Q638.1353262518968 127.668 636.0923000216778 126.12862540646Q634.049273791459 124.58925081292 630.7364910036853 123.62168523737265Q627.4237082159116 122.65411966182528 623.4296557554737 121.78884998916106Q619.4356032950358 120.92358031649685 615.4233073921527 119.6633368740516Q611.4110114892695 118.40309343160632 608.0982287014958 116.37036310427054Q604.7854459137221 114.33763277693475 602.7424196835032 110.99865900715369Q600.6993934532842 107.65968523737264 600.6993934532842 102.50768523737264Q600.6993934532842 97.0273032733579 603.668801647518 92.4938950791242Q606.6382098417516 87.96048688489051 612.6698090179927 85.2385393453284Q618.7014081942337 82.51659180576631 627.8602245827011 82.51659180576631Q633.8926065467158 82.51659180576631 639.79650162584 83.9521049208758Q645.7003967049643 85.38761803598527 650.2052655538695 88.18410492087578L645.5607114675917 99.47505571211792Q641.1097901582484 96.91651636678951 636.5645204855842 95.69275980923477Q632.0192508129201 94.46900325168004 627.7317376978106 94.46900325168004Q623.3824491654021 94.46900325168004 620.6542393236506 95.46510817255583Q617.926029481899 96.46121309343161 616.6999245610232 98.10288358985476Q615.4738196401474 99.7445540862779 615.4738196401474 101.79227704313895Q615.4738196401474 104.33648688489052 617.5168458703664 105.85761803598525Q619.5598721005854 107.37874918707999 622.872654888359 108.30031476262735Q626.1854376761327 109.22188033817471 630.1977335790159 110.0966631259484Q634.210029481899 110.97144591372209 638.2040819423369 112.20393279861261Q642.1981344027748 113.43641968350315 645.5109171905485 115.4413934532842Q648.8236999783221 117.44636722306525 650.8667262085411 120.76709755040105Q652.90975243876 124.08782787773683 652.90975243876 129.14782787773683Q652.90975243876 134.53620984175157 649.9125876869716 139.06961803598526Q646.9154229351832 143.60302623021894 640.8743106438326 146.3432172122263Q634.8331983524821 149.0834081942337 625.6378950791243 149.0834081942337Z" fill="url(#metallic)"/>
+<path class="letter" style="animation-delay:0.75s" d="M712.3081278994148 148.0V83.6H727.247527856059V148.0ZM668.1530639497074 148.0V83.6H683.0924639063517V148.0ZM681.9535425970085 121.59937047474529V109.02511641014524H713.3915360936485V121.59937047474529Z" fill="url(#metallic)"/>
+<path class="letter" style="animation-delay:0.87s" d="M799.7058950791243 149.0834081942337Q791.9984868848906 149.0834081942337 784.8985918057663 147.02135573379582Q777.7986967266421 144.9593032733579 773.4778278777368 141.68222458270105L778.5268688489052 130.41030002167787Q782.62725081292 133.35586559722523 788.3130073704747 135.2434311727726Q793.9987639280295 137.13099674831997 799.7788688489053 137.13099674831997Q804.2391836115327 137.13099674831997 806.9491500108389 136.24513526988943Q809.6591164101452 135.35927379145892 810.931221331021 133.80009017992631Q812.2033262518968 132.24090656839368 812.2033262518968 130.2486967266421Q812.2033262518968 127.668 810.1603000216778 126.12862540646Q808.117273791459 124.58925081292 804.8044910036853 123.62168523737265Q801.4917082159116 122.65411966182528 797.4976557554737 121.78884998916106Q793.5036032950358 120.92358031649685 789.4913073921526 119.6633368740516Q785.4790114892695 118.40309343160632 782.1662287014958 116.37036310427054Q778.8534459137221 114.33763277693475 776.8104196835031 110.99865900715369Q774.7673934532842 107.65968523737264 774.7673934532842 102.50768523737264Q774.7673934532842 97.0273032733579 777.736801647518 92.4938950791242Q780.7062098417516 87.96048688489051 786.7378090179927 85.2385393453284Q792.7694081942337 82.51659180576631 801.9282245827011 82.51659180576631Q807.9606065467158 82.51659180576631 813.86450162584 83.9521049208758Q819.7683967049643 85.38761803598527 824.2732655538695 88.18410492087578L819.6287114675916 99.47505571211792Q815.1777901582484 96.91651636678951 810.6325204855842 95.69275980923477Q806.08725081292 94.46900325168004 801.7997376978105 94.46900325168004Q797.4504491654021 94.46900325168004 794.7222393236506 95.46510817255583Q791.994029481899 96.46121309343161 790.7679245610232 98.10288358985476Q789.5418196401474 99.7445540862779 789.5418196401474 101.79227704313895Q789.5418196401474 104.33648688489052 791.5848458703664 105.85761803598525Q793.6278721005854 107.37874918707999 796.940654888359 108.30031476262735Q800.2534376761326 109.22188033817471 804.2657335790159 110.0966631259484Q808.278029481899 110.97144591372209 812.2720819423369 112.20393279861261Q816.2661344027748 113.43641968350315 819.5789171905485 115.4413934532842Q822.8916999783221 117.44636722306525 824.9347262085411 120.76709755040105Q826.97775243876 124.08782787773683 826.97775243876 129.14782787773683Q826.97775243876 134.53620984175157 823.9805876869716 139.06961803598526Q820.9834229351832 143.60302623021894 814.9423106438326 146.3432172122263Q808.9011983524821 149.0834081942337 799.7058950791243 149.0834081942337Z" fill="url(#metallic)"/>
+<path class="letter" style="animation-delay:0.99s" d="M855.5266212876653 133.25627704313897 854.7192130934317 116.08985085627575 885.5577606763495 83.6H902.1515950574463L874.3644639063516 113.48097376978106L866.0318426186864 122.31164751788424ZM842.2210639497074 148.0V83.6H857.0145163667895V148.0ZM886.3174836332105 148.0 863.3685393453285 119.97829178408844 873.1700294818991 109.34880164751789 903.7171606329937 148.0Z" fill="url(#metallic)"/>
+    </g>
+
+    <!-- Expanding gradient underline -->
+
+    <rect class="underline"
+          x="450"
+          y="173"
+          width="300"
+          height="2"
+          rx="1"
+          fill="url(#underline)"/>
+
+    <!-- Rotating technical interests -->
+
+
+    <g class="command first"
+       style="animation-delay:0s">
+
+        <text x="360.0"
+              y="218"
+              font-family="monospace"
+              font-size="20"
+              textLength="480"
+              lengthAdjust="spacingAndGlyphs"
+              fill="#D8E2B8"
+              clip-path="url(#command-0)">❯ Cybersecurity – AI – Software Systems_</text>
+
+    </g>
+
+
+    <g class="command"
+       style="animation-delay:-18s">
+
+        <text x="420.0"
+              y="218"
+              font-family="monospace"
+              font-size="20"
+              textLength="360"
+              lengthAdjust="spacingAndGlyphs"
+              fill="#D8E2B8"
+              clip-path="url(#command-1)">❯ Agentic AI – Cloud Security_</text>
+
+    </g>
+
+
+    <g class="command"
+       style="animation-delay:-12s">
+
+        <text x="336.0"
+              y="218"
+              font-family="monospace"
+              font-size="20"
+              textLength="528"
+              lengthAdjust="spacingAndGlyphs"
+              fill="#D8E2B8"
+              clip-path="url(#command-2)">❯ Distributed Systems – Privacy Engineering_</text>
+
+    </g>
+
+
+    <g class="command"
+       style="animation-delay:-6s">
+
+        <text x="354.0"
+              y="218"
+              font-family="monospace"
+              font-size="20"
+              textLength="492"
+              lengthAdjust="spacingAndGlyphs"
+              fill="#D8E2B8"
+              clip-path="url(#command-3)">❯ Applied Research – Intelligent Systems_</text>
+
+    </g>
+
+
+    <!-- Terminal signature -->
+
+    <text x="600"
+          y="265"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="15"
+          fill="#A0AA90">curiosity.exe is still running<tspan
+          class="cursor"
+          fill="#DCE8B5">_</tspan></text>
+
+</g>
+
+<rect x=".5"
+      y=".5"
+      width="1199"
+      height="319"
+      rx="16"
+      fill="none"
+      stroke="#414D30"/>
+
+</svg>
