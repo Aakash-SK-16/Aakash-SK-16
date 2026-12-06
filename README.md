@@ -1,255 +1,218 @@
+<!-- AAKASH SK | SYSTEMS RESEARCH PORTFOLIO | standalone edition -->
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=soft&amp;height=210&amp;text=AAKASH%20SK&amp;fontSize=58&amp;fontColor=F0F6FF&amp;fontAlignY=40&amp;desc=CYBERSECURITY%20%2F%20AGENTIC%20AI%20%2F%20CLOUD&amp;descAlignY=69&amp;descSize=16&amp;animation=fadeIn&amp;color=0:081322,50:173652,100:176D65" alt="Aakash SK — Cybersecurity, Agentic AI and Cloud"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=15&amp;duration=3000&amp;pause=1100&amp;color=36BBA9&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Researching+confidential+AI+agent+workflows;Building+Python+APIs+and+distributed+systems;Testing+assumptions+with+reproducible+experiments;Exploring+cloud+security+and+resilient+navigation" alt="Animated research and engineering interests"/><a href="https://www.linkedin.com/in/aakash-sk-0a5608328/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
+<a href="mailto:skaakash.cv@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
+<a href="https://github.com/Aakash-SK-16?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
+<a href="https://orcid.org/0009-0000-7624-1984"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-62950B?style=for-the-badge&amp;logo=orcid&amp;logoColor=white"/></a>
+
+Computer Science (Cybersecurity) · Sri Venkateswaraa College of Technology · India
+
+Research · Technical stack · Projects · Credentials · Activity
+</div>00 / Engineering profile
+Computer Science undergraduate specialising in cybersecurity, working across secure AI systems, backend engineering, distributed services, and applied research. I design prototypes, validate assumptions through controlled experiments, and document the limits of the evidence. My interests extend to cloud security, mathematical optimization, satellite navigation, and efficient edge inference.
+Engineering track	Current direction
+AI & security research	Confidential agent workflows, scoped authorization, protected computation
+Software engineering	Python services, API design, containerized deployments, data-driven applications
+Applied computing	Optimization, state estimation, edge inference, network analysis
+Cloud & infrastructure	AWS foundations, secure deployment patterns, DevOps practices
+
+
+01 / Research spotlight
+OPAQRA — Compute without revealing
+A Resource-Owned Opaque Reference Architecture for Confidential AI Agent Workflows
+
+A research prototype investigating how agents can coordinate authorized operations while protected source data stays inside resource services. The architecture explores ephemeral references, signed capabilities, encrypted inter-resource handoffs, replay resistance, and recovery after response loss. Includes a local LLM demonstration, SDK/MCP integration, monitoring interfaces, and scoped security evaluations.
 <div align="center">
+<a href="https://doi.org/10.5281/zenodo.24741429"><img alt="Research preprint" src="https://img.shields.io/badge/Research%20preprint-176D65?style=for-the-badge&amp;logo=doi&amp;logoColor=white"/></a>
+<a href="https://doi.org/10.5281/zenodo.24739259"><img alt="Software DOI" src="https://img.shields.io/badge/Software%20DOI-21599C?style=for-the-badge&amp;logo=zenodo&amp;logoColor=white"/></a>
+<a href="https://github.com/Aakash-SK-16/OPAQRA-research"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
+<a href="https://github.com/Aakash-SK-16/OPAQRA-research/releases/tag/v1.0.0-research.1"><img alt="Research release" src="https://img.shields.io/badge/Research%20release-5B46A2?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
+<a href="https://github.com/Aakash-SK-16/OPAQRA-research/blob/main/RESEARCH.md"><img alt="Research evidence" src="https://img.shields.io/badge/Research%20evidence-334155?style=for-the-badge"/></a>
+</div>```mermaid
+flowchart LR
+    A[AI agent / SDK] -->|Signed calls and opaque references| B[Resource A]
+    B -->|Encrypted handoff| C[Resource B]
+    C --> D[Authorized outcome]
+    B --- E[(Private facts)]
+    C --- F[(Private facts)]
+```
+Evaluation & release evidence
+Evidence	Scope
+86/86 selected component tests	Research preview validation across nine suites; frontend TypeScript check also passed
+227 verified original source files	Release provenance verification
+240 recovery trials	Recipient-side recovery comparison with simulated response loss
+156 exact-output executions	Four synthetic workloads, local and HTTP adapters
+360 timing executions	Scoped timing-inference experiments; not proof of no leakage
+3,576 states / 10,878 transitions	Bounded recovery-model exploration
+78/78 original package regressions	Earlier portable-package suite, distinct from the release's 86 tests
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=225&text=AAKASH%20SK&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=CYBERSECURITY%20%E2%80%A2%20AI%20%E2%80%A2%20CLOUD&descAlignY=59&descSize=16&animation=fadeIn&color=0:071923,30:075985,65:0F766E,100:F59E0B" alt="Aakash SK — Cybersecurity, AI and Cloud"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=17&duration=2400&pause=750&color=67E8F9&center=true&vCenter=true&width=800&lines=Curious+mind.+Security-first+engineering.;Python+in+one+tab%2C+logs+in+another.;Building+AI+systems+that+do+more+than+look+cool.;Debugging+is+just+detective+work+with+more+tabs." alt="Animated tagline"/>
+Research artifacts: Preprint v1.0 · Software archive · GitHub research preview · ORCID
 
-<br/>
+<sub>Author-submitted preprint, 2 December 2026; not formally peer-reviewed. Software research preview, Apache-2.0. Experiments use synthetic data and bounded assumptions; no production-readiness or universal privacy guarantee is claimed.</sub>
 
-<a href="https://www.linkedin.com/in/aakash-sk-0a5608328"><img src="https://img.shields.io/badge/LET'S%20CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:skaakash.cv@gmail.com"><img src="https://img.shields.io/badge/SEND%20A%20SIGNAL-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://github.com/Aakash-SK-16?tab=repositories"><img src="https://img.shields.io/badge/OPEN%20THE%20LAB-Projects-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-
-<br/><br/>
-
-<sup>Computer Science · Cybersecurity · Applied AI · Chennai, India</sup>
-
-</div>
-
----
-
-## `whoami`
-
-Heyyy!!!! I'm Aakash — a Computer Science undergraduate specialising in Cybersecurity at Sri Venkateswaraa College of Technology.
-
-I like figuring out what happens behind the interface: why a system fails, what a suspicious packet is trying to say, whether a model can run on a tiny device, and why that one dependency worked yesterday. (The last one is a mystery science has yet to solve.)
-
-My approach is simple: **understand the problem, build something testable, measure what happened, then improve it.**
-
-- **Current quests:** agentic AI, LangGraph, AWS cloud foundations, security automation
-- **Research rabbit holes:** resilient satellite positioning, sensor fusion, efficient edge AI
-- **Favourite loop:** `Read → Build → Break (ethically) → Measure → Improve`
-- **Engineering rule:** a good-looking demo is nice; a reproducible result is nicer
-
+Implementation focus: Python · FastAPI · Docker Compose · Ollama/Qwen3:4b · MCP · SDK design · cryptographic authorization · distributed recovery · regression testing · reproducibility.
+02 / Technical stack
+The following technologies reflect project work, coursework, or practical experimentation—not blanket expert-level claims. Tools still being explored are listed separately.
+Programming languages & scripting
+<a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"/></a>
+<a href="https://en.cppreference.com/w/c"><img alt="C" src="https://img.shields.io/badge/C-536A9B?style=for-the-badge&amp;logo=c&amp;logoColor=white"/></a>
+<a href="https://isocpp.org/"><img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-A37709?style=for-the-badge&amp;logo=javascript&amp;logoColor=white"/></a>
+<a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white"/></a>
+<a href="https://www.postgresql.org/docs/"><img alt="SQL" src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"/></a>
+<a href="https://www.gnu.org/software/bash/"><img alt="Bash" src="https://img.shields.io/badge/Bash-405D51?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white"/></a>
+AI agents, ML & optimization
+<a href="https://ollama.com/"><img alt="Ollama" src="https://img.shields.io/badge/Ollama-202932?style=for-the-badge&amp;logo=ollama&amp;logoColor=white"/></a>
+<a href="https://qwenlm.github.io/"><img alt="Qwen3" src="https://img.shields.io/badge/Qwen3-6555B5?style=for-the-badge"/></a>
+<a href="https://modelcontextprotocol.io/"><img alt="MCP" src="https://img.shields.io/badge/MCP-27364C?style=for-the-badge"/></a>
+<a href="https://numpy.org/"><img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white"/></a>
+<a href="https://pandas.pydata.org/"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white"/></a>
+<a href="https://scikit-learn.org/"><img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-A95B0A?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white"/></a>
+<a href="https://www.tensorflow.org/"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-C65307?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white"/></a>
+<a href="https://www.tensorflow.org/lite"><img alt="TensorFlow Lite" src="https://img.shields.io/badge/TensorFlow%20Lite-C65307?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white"/></a>
+<a href="https://developers.google.com/optimization"><img alt="OR-Tools" src="https://img.shields.io/badge/OR--Tools-316AC5?style=for-the-badge&amp;logo=google&amp;logoColor=white"/></a>
+Backend, frontend & data
+<a href="https://fastapi.tiangolo.com/"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-008477?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white"/></a>
+<a href="https://flask.palletsprojects.com/"><img alt="Flask" src="https://img.shields.io/badge/Flask-24292F?style=for-the-badge&amp;logo=flask&amp;logoColor=white"/></a>
+<a href="https://www.uvicorn.org/"><img alt="Uvicorn" src="https://img.shields.io/badge/Uvicorn-3B526B?style=for-the-badge"/></a>
+<a href="https://react.dev/"><img alt="React" src="https://img.shields.io/badge/React-146B83?style=for-the-badge&amp;logo=react&amp;logoColor=white"/></a>
+<a href="https://www.postgresql.org/"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169A0?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"/></a>
+<a href="https://www.mysql.com/"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"/></a>
+<a href="https://sqlite.org/"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-315C79?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Glossary/REST"><img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-344A65?style=for-the-badge"/></a>
+<a href="https://scapy.net/"><img alt="Scapy" src="https://img.shields.io/badge/Scapy-384A5E?style=for-the-badge"/></a>
+Cybersecurity & systems engineering
+<a href="https://www.kali.org/"><img alt="Kali Linux" src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white"/></a>
+<a href="https://www.wireshark.org/"><img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white"/></a>
+<a href="https://www.linux.org/"><img alt="Linux" src="https://img.shields.io/badge/Linux-6C5718?style=for-the-badge&amp;logo=linux&amp;logoColor=white"/></a>
+<img alt="Threat modeling" src="https://img.shields.io/badge/Threat%20modeling-5B466D?style=for-the-badge"/>
+<img alt="Packet analysis" src="https://img.shields.io/badge/Packet%20analysis-345477?style=for-the-badge"/>
+<img alt="Intrusion detection" src="https://img.shields.io/badge/Intrusion%20detection-8B3A4E?style=for-the-badge"/>
+<img alt="Capability signing" src="https://img.shields.io/badge/Capability%20signing-176D65?style=for-the-badge"/>
+<img alt="Replay protection" src="https://img.shields.io/badge/Replay%20protection-176D65?style=for-the-badge"/>
+<img alt="Opaque tokenization" src="https://img.shields.io/badge/Opaque%20tokenization-176D65?style=for-the-badge"/>
+<img alt="Encrypted handoffs" src="https://img.shields.io/badge/Encrypted%20handoffs-176D65?style=for-the-badge"/>
+<img alt="Security testing" src="https://img.shields.io/badge/Security%20testing-5B466D?style=for-the-badge"/>
+Development, deployment & research tooling
+<a href="https://www.docker.com/"><img alt="Docker" src="https://img.shields.io/badge/Docker-1C75B5?style=for-the-badge&amp;logo=docker&amp;logoColor=white"/></a>
+<a href="https://docs.docker.com/compose/"><img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-1C75B5?style=for-the-badge&amp;logo=docker&amp;logoColor=white"/></a>
+<a href="https://git-scm.com/"><img alt="Git" src="https://img.shields.io/badge/Git-B8462F?style=for-the-badge&amp;logo=git&amp;logoColor=white"/></a>
+<a href="https://github.com/Aakash-SK-16"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
+<a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-275DA5?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"/></a>
+<a href="https://www.apple.com/macos/"><img alt="macOS" src="https://img.shields.io/badge/macOS-364155?style=for-the-badge&amp;logo=apple&amp;logoColor=white"/></a>
+<a href="https://jupyter.org/"><img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-AD561F?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white"/></a>
+<a href="https://www.latex-project.org/"><img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-26766B?style=for-the-badge&amp;logo=latex&amp;logoColor=white"/></a>
+<a href="https://zenodo.org/"><img alt="Zenodo" src="https://img.shields.io/badge/Zenodo-2466A6?style=for-the-badge&amp;logo=zenodo&amp;logoColor=white"/></a>
+<a href="https://www.raspberrypi.com/"><img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&amp;logo=raspberrypi&amp;logoColor=white"/></a>
+<a href="https://www.rtl-sdr.com/"><img alt="RTL-SDR" src="https://img.shields.io/badge/RTL--SDR-344A65?style=for-the-badge"/></a>
+<a href="https://www.arduino.cc/"><img alt="Arduino" src="https://img.shields.io/badge/Arduino-008184?style=for-the-badge&amp;logo=arduino&amp;logoColor=white"/></a>
 <details>
-<summary><b>🔎 More about my current learning queue</b></summary>
+<summary><b>Expand exploration layer — cloud, data, ML, additional tools</b></summary>
+<br/>
+<a href="https://aws.amazon.com/"><img alt="AWS · learning" src="https://img.shields.io/badge/AWS%20%C2%B7%20learning-364155?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=white"/></a>
+<a href="https://www.langchain.com/langgraph"><img alt="LangGraph · learning" src="https://img.shields.io/badge/LangGraph%20%C2%B7%20learning-245B56?style=for-the-badge&amp;logo=langgraph&amp;logoColor=white"/></a>
+<a href="https://cloud.google.com/"><img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-345CA8?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white"/></a>
+<a href="https://kubernetes.io/"><img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white"/></a>
+<a href="https://developer.hashicorp.com/terraform"><img alt="Terraform" src="https://img.shields.io/badge/Terraform-6950B2?style=for-the-badge&amp;logo=terraform&amp;logoColor=white"/></a>
+<a href="https://kafka.apache.org/"><img alt="Apache Kafka" src="https://img.shields.io/badge/Apache%20Kafka-24292F?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=white"/></a>
+<a href="https://redis.io/"><img alt="Redis" src="https://img.shields.io/badge/Redis-A52E35?style=for-the-badge&amp;logo=redis&amp;logoColor=white"/></a>
+<a href="https://keras.io/"><img alt="Keras" src="https://img.shields.io/badge/Keras-A52E35?style=for-the-badge&amp;logo=keras&amp;logoColor=white"/></a>
+<a href="https://onnx.ai/"><img alt="ONNX" src="https://img.shields.io/badge/ONNX-345CA8?style=for-the-badge&amp;logo=onnx&amp;logoColor=white"/></a>
+<a href="https://spark.apache.org/"><img alt="Spark" src="https://img.shields.io/badge/Spark-B65726?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white"/></a>
+<a href="https://www.dask.org/"><img alt="Dask" src="https://img.shields.io/badge/Dask-9E5D21?style=for-the-badge&amp;logo=dask&amp;logoColor=white"/></a>
+<a href="https://neo4j.com/"><img alt="Neo4j" src="https://img.shields.io/badge/Neo4j-386DAB?style=for-the-badge&amp;logo=neo4j&amp;logoColor=white"/></a>
+<a href="https://www.hyperledger.org/"><img alt="Hyperledger" src="https://img.shields.io/badge/Hyperledger-344A65?style=for-the-badge"/></a>
+<a href="https://tauri.app/"><img alt="Tauri" src="https://img.shields.io/badge/Tauri-856D24?style=for-the-badge&amp;logo=tauri&amp;logoColor=white"/></a>
+<a href="https://mui.com/"><img alt="Material UI" src="https://img.shields.io/badge/Material%20UI-146B83?style=for-the-badge&amp;logo=mui&amp;logoColor=white"/></a>
+<a href="https://www.virtualbox.org/"><img alt="VirtualBox" src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&amp;logo=virtualbox&amp;logoColor=white"/></a>
+<a href="https://brew.sh/"><img alt="Homebrew" src="https://img.shields.io/badge/Homebrew-856D24?style=for-the-badge&amp;logo=homebrew&amp;logoColor=white"/></a>
+<a href="https://dev.java/"><img alt="Java · coursework" src="https://img.shields.io/badge/Java%20%C2%B7%20coursework-A34B25?style=for-the-badge"/></a>
+<a href="https://www.astropy.org/"><img alt="Astropy / SGP4" src="https://img.shields.io/badge/Astropy%20%2F%20SGP4-344A65?style=for-the-badge"/></a>
+<a href="https://flower.ai/"><img alt="Flower" src="https://img.shields.io/badge/Flower-344A65?style=for-the-badge"/></a>
+<a href="https://cloud.google.com/bigquery"><img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-345CA8?style=for-the-badge&amp;logo=googlebigquery&amp;logoColor=white"/></a>
+<a href="https://cloud.google.com/storage"><img alt="Cloud Storage" src="https://img.shields.io/badge/Cloud%20Storage-345CA8?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white"/></a>
 
-- Exploring tool-using AI workflows and how to validate their actions
-- Learning AWS architecture and secure cloud deployment fundamentals
-- Studying network traffic patterns and DDoS detection approaches
-- Investigating LEO signals, Doppler observations, orbit propagation and state estimation
-- Learning how model size, latency and hardware constraints affect edge inference
+AWS and LangGraph are active learning areas; the other tools here represent exploration or coursework rather than production proficiency.
+</details>03 / Selected engineering projects
+DTC Intelligent Bus Scheduling & Route Management
+Applied optimization · August 2026
+<a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"/></a>
+<a href="https://developers.google.com/optimization"><img alt="OR-Tools" src="https://img.shields.io/badge/OR--Tools-316AC5?style=flat-square&amp;logo=google&amp;logoColor=white"/></a>
+<img alt="Data analysis" src="https://img.shields.io/badge/Data%20analysis-176D65?style=flat-square"/>
 
-</details>
+Used 99,286 scheduled stop records to investigate reserve-bus allocation and minimum route coverage. Applied operations-research methods to a transport scheduling problem, with a focus on structured data and constrained optimization.
+Cognitive Opportunistic LEO-PNT Receiver
+Satellite navigation · Research prototype · SIH 2025 hardware grand finalist
+<a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"/></a>
+<a href="https://www.tensorflow.org/lite"><img alt="TensorFlow Lite" src="https://img.shields.io/badge/TensorFlow%20Lite-C65307?style=flat-square&amp;logo=tensorflow&amp;logoColor=white"/></a>
+<a href="https://www.raspberrypi.com/"><img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white"/></a>
+<img alt="RTL-SDR" src="https://img.shields.io/badge/RTL--SDR-344A65?style=flat-square"/>
 
----
+Explored LEO signals of opportunity for GNSS-degraded navigation, simulated Doppler and pseudorange observations, orbit propagation concepts, and Extended Kalman Filter state estimation. Prototype direction: Raspberry Pi and RTL-SDR; not a claim of validated field-navigation accuracy.
+DDoS Detection & Mitigation
+Network security · Prototype
+<a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"/></a>
+<a href="https://fastapi.tiangolo.com/"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-008477?style=flat-square&amp;logo=fastapi&amp;logoColor=white"/></a>
+<a href="https://scapy.net/"><img alt="Scapy" src="https://img.shields.io/badge/Scapy-344A65?style=flat-square"/></a>
+<a href="https://www.docker.com/"><img alt="Docker" src="https://img.shields.io/badge/Docker-1C75B5?style=flat-square&amp;logo=docker&amp;logoColor=white"/></a>
 
-## The stack: choose your fighter
+Explored suspicious traffic detection, monitoring APIs, detection records, anomaly thresholds, and mitigation workflows. Focused on network visibility and controlled security testing.
+Sentinel
+Full-stack application prototype
+<a href="https://react.dev/"><img alt="React" src="https://img.shields.io/badge/React-146B83?style=flat-square&amp;logo=react&amp;logoColor=white"/></a>
+<a href="https://flask.palletsprojects.com/"><img alt="Flask" src="https://img.shields.io/badge/Flask-24292F?style=flat-square&amp;logo=flask&amp;logoColor=white"/></a>
+<a href="https://www.postgresql.org/"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169A0?style=flat-square&amp;logo=postgresql&amp;logoColor=white"/></a>
+<a href="https://docs.docker.com/compose/"><img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-1C75B5?style=flat-square&amp;logo=docker&amp;logoColor=white"/></a>
 
-*Official project logos, recognisable colours, and clickable badges. Some are tools I've used, some I've explored, and some are currently on my learning list—no fake “expert in everything” badge here.*
-
-### `01` — Languages & everyday tools
-
-<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python"/></a>
-<a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C"/></a>
-<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/></a>
-<a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/></a>
-<a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/></a>
-<a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://jupyter.org/"><img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/></a>
-<a href="https://brew.sh/"><img src="https://img.shields.io/badge/Homebrew-FBB040?style=for-the-badge&logo=homebrew&logoColor=black" alt="Homebrew"/></a>
-
-### `02` — Cybersecurity & systems
-
-<a href="https://www.kali.org/"><img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/></a>
-<a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/></a>
-<a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/></a>
-<a href="https://www.virtualbox.org/"><img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox"/></a>
-<img src="https://img.shields.io/badge/Network_Security-0F172A?style=for-the-badge&logo=cisco&logoColor=white" alt="Network Security"/>
-<img src="https://img.shields.io/badge/Threat_Detection-B91C1C?style=for-the-badge&logo=shield&logoColor=white" alt="Threat Detection"/>
-<img src="https://img.shields.io/badge/Incident_Response-B45309?style=for-the-badge" alt="Incident Response"/>
-<img src="https://img.shields.io/badge/DDoS_Mitigation-7F1D1D?style=for-the-badge" alt="DDoS Mitigation"/>
-
-### `03` — Web, APIs & databases
-
-<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/></a>
-<a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/></a>
-<a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/></a>
-<a href="https://mui.com/"><img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI"/></a>
-<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
-<a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/></a>
-<a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/></a>
-
-### `04` — AI, ML & data engineering
-
-<a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/></a>
-<a href="https://keras.io/"><img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/></a>
-<a href="https://onnx.ai/"><img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/></a>
-<a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/></a>
-<a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/></a>
-<a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/></a>
-<a href="https://spark.apache.org/"><img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark"/></a>
-<a href="https://www.dask.org/"><img src="https://img.shields.io/badge/Dask-FDA061?style=for-the-badge" alt="Dask"/></a>
-<a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph"/></a>
-<a href="https://www.tensorflow.org/lite"><img src="https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow Lite"/></a>
-
-### `05` — Cloud, DevOps, hardware & platforms
-
-<a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-LEARNING-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS — learning"/></a>
-<a href="https://cloud.google.com/"><img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/></a>
-<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/></a>
-<a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/></a>
-<a href="https://developer.hashicorp.com/terraform"><img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/></a>
-<a href="https://kafka.apache.org/"><img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka"/></a>
-<a href="https://www.raspberrypi.com/"><img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"/></a>
-<a href="https://www.arduino.cc/"><img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/></a>
-<a href="https://neo4j.com/"><img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"/></a>
-<a href="https://www.hyperledger.org/"><img src="https://img.shields.io/badge/Hyperledger-2F3134?style=for-the-badge" alt="Hyperledger"/></a>
-<a href="https://tauri.app/"><img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black" alt="Tauri"/></a>
-<img src="https://img.shields.io/badge/RTL--SDR-334155?style=for-the-badge" alt="RTL-SDR"/>
-
-<sub>Also explored: BigQuery · Cloud Storage · Docker Compose · Astropy · SGP4 · Flower federated learning</sub>
-
----
-
-## Projects, aka things that escaped the notes app
-
-### 🛰️ Cognitive LEO-PNT Receiver
-
-<img src="https://img.shields.io/badge/DOMAIN-Satellite%20Navigation-075985?style=flat-square" alt="Satellite navigation"/> <img src="https://img.shields.io/badge/STATUS-Research%20Prototype-0F766E?style=flat-square" alt="Research prototype"/>
-
-Exploring how Low Earth Orbit signals of opportunity could complement GNSS when satellite navigation is degraded.
-
-- Simulated observables: Doppler and pseudorange
-- Orbit-aware feature engineering and SGP4 concepts
-- Extended Kalman Filter state estimation
-- Raspberry Pi + RTL-SDR prototype direction
-
-**Tools:** Python · TensorFlow Lite · RTL-SDR · Raspberry Pi · Astropy/SGP4
-
-### 🛡️ DDoS Detection & Mitigation
-
-<img src="https://img.shields.io/badge/DOMAIN-Network%20Security-B91C1C?style=flat-square" alt="Network security"/> <img src="https://img.shields.io/badge/FOCUS-Traffic%20Analysis-1D4ED8?style=flat-square" alt="Traffic analysis"/>
-
-A security engineering project focused on suspicious traffic patterns, detection records, monitoring APIs, and mitigation workflows.
-
-**Tools:** Python · FastAPI · Scapy · PostgreSQL · Docker
-
-### 🧭 Sentinel
-
-<img src="https://img.shields.io/badge/DOMAIN-Full--Stack%20Prototype-0F766E?style=flat-square" alt="Full-stack prototype"/>
-
-A dashboard-oriented web application connecting a React interface with backend APIs and database services.
-
-**Tools:** React · Flask · PostgreSQL · Docker Compose
-
-### 🎙️ Edge AI & voice activation
-
-Exploring low-latency voice activation and inference on constrained devices, where compute and memory don't grow just because the model wants them to.
-
-**Focus:** TinyML concepts · TensorFlow Lite · efficient inference
-
+Dashboard-oriented application connecting a React interface, backend APIs and database services.
 <details>
-<summary><b>Other experiments & research themes</b></summary>
+<summary><b>Additional experiments & research interests</b></summary>- Edge AI and voice activation: TinyML, low-latency inference and hardware constraints.
+- HID automation for authorised security training and attack-vector awareness.
+- Peer-to-peer energy management, blockchain traceability and graph-data exploration.
+- Cloud infrastructure, agent orchestration and secure deployment patterns.
+</details>Explore public repositories
+04 / Milestones & credentials
+Milestone	Context
+Research preprint & software release	OPAQRA · December 2026
+Smart India Hackathon 2025 — Hardware Edition	Grand finalist, Team Nexovate · SIH25217
+Blockocast 2.0	1st Prize · SVCT Blockchain Club
+K7 Academy Cybersecurity Workshop & Assessment	Distinction · UmagineTN 2026
 
-- HID automation for controlled cybersecurity training and attack-vector awareness
-- Secure energy management and peer-to-peer microgrid concepts
-- Blockchain, data traceability, and graph-data exploration
 
-</details>
+<details open>
+<summary><b>Completed certificates</b></summary>
+<br/><a href="https://www.coursera.org/professional-certificates/google-cybersecurity"><img alt="Google Cybersecurity Professional Certificate" src="https://img.shields.io/badge/Google%20Cybersecurity%20Professional%20Certificate-4285F4?style=flat-square&amp;logo=google&amp;logoColor=white"/></a>
 
----
 
-## Research radar
+<img alt="Google AI Essentials Specialization" src="https://img.shields.io/badge/Google%20AI%20Essentials%20Specialization-4285F4?style=flat-square&amp;logo=google&amp;logoColor=white"/>
 
-<img src="https://img.shields.io/badge/01-RESILIENT%20POSITIONING-0F766E?style=for-the-badge" alt="Resilient positioning"/>
-<img src="https://img.shields.io/badge/02-SECURITY%20AUTOMATION-B91C1C?style=for-the-badge" alt="Security automation"/>
-<img src="https://img.shields.io/badge/03-AGENTIC%20AI-1D4ED8?style=for-the-badge" alt="Agentic AI"/>
-<img src="https://img.shields.io/badge/04-EDGE%20INTELLIGENCE-B45309?style=for-the-badge" alt="Edge intelligence"/>
 
-Things I'm curious about:
+<img alt="IBM Artificial Intelligence Fundamentals" src="https://img.shields.io/badge/IBM%20Artificial%20Intelligence%20Fundamentals-054ADA?style=flat-square&amp;logo=ibm&amp;logoColor=white"/>
 
-- Can opportunistic LEO signals and sensor fusion improve navigation when GNSS is unreliable?
-- How do we make traffic anomaly detection useful when patterns change?
-- How should AI agents validate tool calls and fail safely?
-- What accuracy/latency/power trade-offs matter for models running at the edge?
 
-`Read → Hypothesise → Prototype → Evaluate → Document → Repeat`
+<img alt="IBM Getting Started with Artificial Intelligence" src="https://img.shields.io/badge/IBM%20Getting%20Started%20with%20Artificial%20Intelligence-054ADA?style=flat-square&amp;logo=ibm&amp;logoColor=white"/>
 
-A research idea is a starting point—not a result until it has evidence behind it.
 
----
+<img alt="Udemy Master Java, Python, C &amp; C++" src="https://img.shields.io/badge/Udemy%20Master%20Java%2C%20Python%2C%20C%20%26%20C%2B%2B-8542C4?style=flat-square&amp;logo=udemy&amp;logoColor=white"/>
+</details>05 / GitHub activity
+<div align="center"><a href="https://github.com/Aakash-SK-16"><img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aakash-SK-16&amp;bg_color=101C2D&amp;color=C9D9EB&amp;line=54F3D0&amp;point=7C9BFF&amp;area=true&amp;hide_border=true" alt="Public contribution activity graph"/></a>
 
-## Milestones & certificates
+<a href="https://github.com/Aakash-SK-16"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=Aakash-SK-16&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101C2D&amp;title_color=54F3D0&amp;icon_color=7C9BFF&amp;text_color=C9D9EB" alt="GitHub public statistics"/></a>
+<a href="https://github.com/Aakash-SK-16"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aakash-SK-16&amp;layout=compact&amp;hide_border=true&amp;bg_color=101C2D&amp;title_color=54F3D0&amp;text_color=C9D9EB" alt="Language distribution in public repositories, not proficiency"/></a>
 
-<img src="https://img.shields.io/badge/1st%20PRIZE-Blockocast%202.0-D97706?style=for-the-badge" alt="Blockocast first prize"/>
-<img src="https://img.shields.io/badge/SMART%20INDIA%20HACKATHON-2025%20Grand%20Finalist%20Entry-0F766E?style=for-the-badge" alt="SIH 2025 Grand Finalist entry"/>
-<img src="https://img.shields.io/badge/DISTINCTION-K7%20Cybersecurity%20Workshop-1D4ED8?style=for-the-badge" alt="K7 cybersecurity distinction"/>
+<a href="https://github.com/Aakash-SK-16"><img width="72%" src="https://streak-stats.demolab.com?user=Aakash-SK-16&amp;hide_border=true&amp;background=101C2D&amp;ring=54F3D0&amp;fire=7C9BFF&amp;currStreakLabel=C9D9EB&amp;sideLabels=C9D9EB&amp;dates=9BB1CB&amp;currStreakNum=F0F6FF&amp;sideNums=F0F6FF" alt="Public contribution streak"/></a>
 
-- **Smart India Hackathon 2025 — Hardware Edition:** Team Nexovate, SIH25217, Cognitive Opportunistic LEO-PNT Receiver System.
-- **Blockocast 2.0:** 1st Prize, SVCT Blockchain Club.
-- **K7 Academy Cybersecurity Workshop & Assessment:** Distinction, UmagineTN 2026 (9 January 2026).
+<sub>Live cards depend on public GitHub data and third-party services. Language distribution measures repository composition, not skill level.</sub>
+</div><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=5&amp;color=0:54F3D0,50:176D65,100:7C9BFF" alt="Teal and blue divider"/>READ → MODEL → BUILD → TEST → MEASURE → DOCUMENT
 
-### Completed certificates
+Open to software engineering, AI systems, cybersecurity and research collaborations.
 
-<img src="https://img.shields.io/badge/Google-Cybersecurity%20Professional%20Certificate-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Cybersecurity Professional Certificate"/>
-<br/>
-<img src="https://img.shields.io/badge/Google-AI%20Essentials%20Specialization-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google AI Essentials"/>
-<br/>
-<img src="https://img.shields.io/badge/IBM-Artificial%20Intelligence%20Fundamentals-054ADA?style=flat-square&logo=ibm&logoColor=white" alt="IBM AI Fundamentals"/>
-<br/>
-<img src="https://img.shields.io/badge/IBM-Getting%20Started%20with%20Artificial%20Intelligence-054ADA?style=flat-square&logo=ibm&logoColor=white" alt="IBM Getting Started with AI"/>
-<br/>
-<img src="https://img.shields.io/badge/Udemy-Master%20Java%2C%20Python%2C%20C%20%26%20C%2B%2B-A435F0?style=flat-square&logo=udemy&logoColor=white" alt="Udemy programming course"/>
+<a href="https://www.linkedin.com/in/aakash-sk-0a5608328/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
+<a href="mailto:skaakash.cv@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
+<a href="https://github.com/Aakash-SK-16?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
+<a href="https://orcid.org/0009-0000-7624-1984"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-62950B?style=for-the-badge&amp;logo=orcid&amp;logoColor=white"/></a>
 
----
-
-## GitHub telemetry
-
-<div align="center">
-
-<a href="https://github.com/Aakash-SK-16">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aakash-SK-16&show_icons=true&hide_border=true&rank_icon=github&bg_color=071923&title_color=67E8F9&icon_color=F59E0B&text_color=E2E8F0" alt="GitHub stats"/>
-</a>
-<a href="https://github.com/Aakash-SK-16">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aakash-SK-16&layout=compact&hide_border=true&bg_color=071923&title_color=67E8F9&text_color=E2E8F0" alt="Top languages"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/Aakash-SK-16">
-<img width="85%" src="https://streak-stats.demolab.com?user=Aakash-SK-16&hide_border=true&background=071923&ring=0F766E&fire=F59E0B&currStreakLabel=E2E8F0&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/Aakash-SK-16">
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aakash-SK-16&bg_color=071923&color=CBD5E1&line=0F766E&point=F59E0B&area=true&hide_border=true" alt="Contribution graph"/>
-</a>
-
-<sub>These cards are generated by third-party services; availability, cache refresh and displayed metrics may vary.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:06B6D4,35:0F766E,70:F59E0B,100:075985" width="100%" alt="Teal and amber gradient divider"/>
-
-## Have a good problem? Let's investigate it.
-
-<a href="https://www.linkedin.com/in/aakash-sk-0a5608328"><img src="https://img.shields.io/badge/LINKEDIN-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:skaakash.cv@gmail.com"><img src="https://img.shields.io/badge/GMAIL-Send%20a%20Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://github.com/Aakash-SK-16?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-Explore%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:071923,30:075985,65:0F766E,100:F59E0B" alt="Teal, ocean blue and amber animated footer"/>
-
-<sub>Secure by design. Curious by default. Occasionally defeated by a missing dependency.</sub>
-
+<sub>Build with intent. Validate with evidence. Document the boundaries.</sub>
 </div>
