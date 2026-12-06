@@ -2,654 +2,205 @@
 
 <img src="./assets/aurora.svg" width="100%" alt="Aakash SK — Cybersecurity, AI and Software Systems"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1400&color=A5B4FC&center=true&vCenter=true&width=650&lines=Building+systems.+Questioning+assumptions.;Interested+in+what+happens+under+the+hood.;Making+AI+useful+without+making+privacy+optional.;It+works+on+my+machine.+Now+let's+make+it+reproducible." alt="Animated introduction"/>
-
-<br/>
-
-<a href="https://github.com/Aakash-SK-16">
-  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/aakash-sk-0a5608328/">
-  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-</a>
-<a href="mailto:skaakash.cv@gmail.com">
-  <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"/>
-</a>
-<a href="https://doi.org/10.5281/zenodo.24739259">
-  <img src="https://img.shields.io/badge/Research-161B22?style=flat-square&logo=zenodo&logoColor=38BDF8" alt="Research"/>
-</a>
+<a href="https://github.com/Aakash-SK-16?tab=repositories"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/aakash-sk-0a5608328/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:skaakash.cv@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+<a href="https://doi.org/10.5281/zenodo.24739259"><img src="https://img.shields.io/badge/Research-161B22?style=for-the-badge&logo=zenodo&logoColor=38BDF8" alt="Research"/></a>
 
 </div>
 
-<br/>
+## `> whoami`
 
-## ❯ `whoami`
+Hey, I'm **Aakash SK**, a Computer Science undergraduate specialising in Cybersecurity at Sri Venkateswaraa College of Technology.
 
-Hey, I'm **Aakash SK** — a Computer Science undergraduate specialising in Cybersecurity at Sri Venkateswaraa College of Technology.
+I like understanding what happens beneath the abstraction layer — from network packets and distributed services to autonomous AI agents and satellite signals.
 
-I enjoy understanding systems beyond their interfaces. Whether it's an AI agent handling confidential information, a network behaving suspiciously, or a satellite signal trying to make itself useful, I'm usually interested in what happens underneath.
-
-My interests sit somewhere between **cybersecurity, artificial intelligence, software engineering, cloud computing and applied research.**
-
-I like building things that solve actual problems, experimenting with unfamiliar technologies, and occasionally discovering that the bug was in the documentation I didn't read.
+My interests span **Cybersecurity, Agentic AI, Software Engineering, Cloud Computing and Applied Research.** I build, experiment, benchmark and occasionally spend hours debugging a problem caused by one line of code.
 
 ```text
-$ cat /etc/aakash
+$ status --verbose
 
-interests    : Cybersecurity, Agentic AI, Software Systems
-               Distributed Computing, Cloud, Applied Research
-
-approach     : Understand → Build → Test → Repeat
-
-environment  : macOS, Linux, Terminal, Docker
-
-curiosity    : enabled
-assumptions  : subject to verification
-coffee       : optional dependency
+Focus     : Secure & intelligent systems
+Runtime   : macOS / Linux
+Currently : Building, researching, learning
+Exit code : 0 (optimistically)
 ```
 
-<br/>
+## `> ls ~/stack`
 
-## ❯ `ls ~/stack`
+#### Languages
 
-<sub>Things I've built with, experimented with, or spent questionable amounts of time debugging.</sub>
+<a href="https://www.python.org/"><img height="38" src="https://skillicons.dev/icons?i=py" alt="Python" title="Python"/></a>
+<a href="https://en.cppreference.com/w/c"><img height="38" src="https://skillicons.dev/icons?i=c" alt="C" title="C"/></a>
+<a href="https://isocpp.org/"><img height="38" src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img height="38" src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript"/></a>
+<a href="https://www.java.com/"><img height="38" src="https://skillicons.dev/icons?i=java" alt="Java" title="Java"/></a>
+<a href="https://www.gnu.org/software/bash/"><img height="38" src="https://skillicons.dev/icons?i=bash" alt="Bash" title="Bash"/></a>
+<a href="https://www.mysql.com/"><img height="30" src="https://img.shields.io/badge/SQL-334155?style=for-the-badge" alt="SQL" title="SQL"/></a>
 
-<br/>
+#### Frontend & interfaces
 
-#### Programming languages
-
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" height="43" alt="Python"/></a>
-<a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" height="43" alt="C"/></a>
-<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="43" alt="C++"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="43" alt="JavaScript"/></a>
-<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" height="43" alt="Java"/></a>
-<a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" height="43" alt="Bash"/></a>
-
-<sub>Python · C · C++ · JavaScript · Java · Bash · SQL</sub>
-
-<br/>
-
-#### Frontend
-
-<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="43" alt="React"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="43" alt="HTML"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="43" alt="CSS"/></a>
-<a href="https://mui.com/"><img src="https://skillicons.dev/icons?i=materialui" height="43" alt="Material UI"/></a>
-
-<sub>React · HTML · CSS · Material UI</sub>
-
-<br/>
+<a href="https://react.dev/"><img height="38" src="https://skillicons.dev/icons?i=react" alt="React" title="React"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img height="38" src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img height="38" src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS"/></a>
+<a href="https://mui.com/"><img height="38" src="https://skillicons.dev/icons?i=materialui" alt="Material UI" title="Material UI"/></a>
 
 #### Backend & databases
 
-<a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" height="43" alt="FastAPI"/></a>
-<a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" height="43" alt="Flask"/></a>
-<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="43" alt="PostgreSQL"/></a>
-<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="43" alt="MySQL"/></a>
-<a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" height="43" alt="SQLite"/></a>
-<a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" height="43" alt="Postman"/></a>
+<a href="https://fastapi.tiangolo.com/"><img height="38" src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI"/></a>
+<a href="https://flask.palletsprojects.com/"><img height="38" src="https://skillicons.dev/icons?i=flask" alt="Flask" title="Flask"/></a>
+<a href="https://www.postgresql.org/"><img height="38" src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL"/></a>
+<a href="https://www.mysql.com/"><img height="38" src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL"/></a>
+<a href="https://www.sqlite.org/"><img height="38" src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" title="SQLite"/></a>
+<a href="https://www.postman.com/"><img height="38" src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman"/></a>
 
-<sub>FastAPI · Flask · PostgreSQL · MySQL · SQLite · REST APIs · Uvicorn</sub>
+`REST APIs` · `Uvicorn` · `Database design`
 
-<br/>
+#### AI, ML & data
 
-#### AI & scientific computing
+<a href="https://www.tensorflow.org/"><img height="38" src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow" title="TensorFlow"/></a>
+<a href="https://scikit-learn.org/"><img height="38" src="https://skillicons.dev/icons?i=sklearn" alt="Scikit-learn" title="Scikit-learn"/></a>
+<a href="https://keras.io/"><img height="38" src="https://cdn.simpleicons.org/keras/D00000" alt="Keras" title="Keras"/></a>
+<a href="https://numpy.org/"><img height="38" src="https://cdn.simpleicons.org/numpy/4D77CF" alt="NumPy" title="NumPy"/></a>
+<a href="https://pandas.pydata.org/"><img height="38" src="https://cdn.simpleicons.org/pandas/9B8ADB" alt="Pandas" title="Pandas"/></a>
+<a href="https://ollama.com/"><img height="38" src="https://cdn.simpleicons.org/ollama/8B949E" alt="Ollama" title="Ollama"/></a>
 
-<a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow" height="43" alt="TensorFlow"/></a>
-<a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn" height="43" alt="Scikit-learn"/></a>
-<a href="https://keras.io/"><img src="https://cdn.simpleicons.org/keras/D00000" height="36" alt="Keras"/></a>
-<a href="https://numpy.org/"><img src="https://cdn.simpleicons.org/numpy/4D77CF" height="36" alt="NumPy"/></a>
-<a href="https://pandas.pydata.org/"><img src="https://cdn.simpleicons.org/pandas/9B8ADB" height="36" alt="Pandas"/></a>
-<a href="https://ollama.com/"><img src="https://cdn.simpleicons.org/ollama/8B949E" height="36" alt="Ollama"/></a>
+`Qwen3` · `LLM tool calling` · `Agentic AI` · `ONNX` · `TensorFlow Lite`
 
-<sub>TensorFlow · Keras · Scikit-learn · NumPy · Pandas · Ollama · Qwen3 · ONNX · TensorFlow Lite</sub>
+#### Security & networking
 
-<br/>
+<a href="https://www.kali.org/"><img height="38" src="https://skillicons.dev/icons?i=kali" alt="Kali Linux" title="Kali Linux"/></a>
+<a href="https://www.wireshark.org/"><img height="38" src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" title="Wireshark"/></a>
+<a href="https://www.virtualbox.org/"><img height="38" src="https://cdn.simpleicons.org/virtualbox/4389C7" alt="VirtualBox" title="VirtualBox"/></a>
 
-#### DevOps & environments
+`Packet analysis` · `Scapy` · `Cryptography` · `Threat detection` · `Replay protection` · `Privacy engineering` · `Network security`
 
-<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="43" alt="Docker"/></a>
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="43" alt="Git"/></a>
-<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="43" alt="GitHub"/></a>
-<a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" height="43" alt="GitHub Actions"/></a>
-<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" height="43" alt="Linux"/></a>
-<a href="https://www.apple.com/macos/"><img src="https://skillicons.dev/icons?i=apple" height="43" alt="macOS"/></a>
-<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="43" alt="VS Code"/></a>
+#### DevOps & systems
 
-<sub>Docker · Docker Compose · Git · GitHub · GitHub Actions · Linux · macOS · VS Code</sub>
+<a href="https://www.docker.com/"><img height="38" src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker"/></a>
+<a href="https://git-scm.com/"><img height="38" src="https://skillicons.dev/icons?i=git" alt="Git" title="Git"/></a>
+<a href="https://github.com/"><img height="38" src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub"/></a>
+<a href="https://github.com/features/actions"><img height="38" src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" title="GitHub Actions"/></a>
+<a href="https://www.linux.org/"><img height="38" src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux"/></a>
+<a href="https://www.apple.com/macos/"><img height="38" src="https://skillicons.dev/icons?i=apple" alt="macOS" title="macOS"/></a>
+<a href="https://code.visualstudio.com/"><img height="38" src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code"/></a>
 
-<br/>
+`Docker Compose` · `Container isolation` · `Shell scripting`
 
-#### Cybersecurity & networking
+#### Hardware & edge
 
-<a href="https://www.kali.org/"><img src="https://skillicons.dev/icons?i=kali" height="43" alt="Kali Linux"/></a>
-<a href="https://www.wireshark.org/"><img src="https://cdn.simpleicons.org/wireshark/1679A7" height="36" alt="Wireshark"/></a>
-<a href="https://www.virtualbox.org/"><img src="https://cdn.simpleicons.org/virtualbox/4389C7" height="36" alt="VirtualBox"/></a>
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" height="43" alt="Python security automation"/></a>
+<a href="https://www.raspberrypi.com/"><img height="38" src="https://skillicons.dev/icons?i=raspberrypi" alt="Raspberry Pi" title="Raspberry Pi"/></a>
+<a href="https://www.arduino.cc/"><img height="38" src="https://skillicons.dev/icons?i=arduino" alt="Arduino" title="Arduino"/></a>
+<a href="https://www.espressif.com/"><img height="38" src="https://cdn.simpleicons.org/espressif/E7352C" alt="ESP32" title="ESP32"/></a>
 
-<sub>Network security · Packet analysis · Scapy · Threat detection · Cryptography · Security automation · Privacy engineering</sub>
+`RTL-SDR` · `TinyML` · `IoT` · `Sensor fusion`
 
-<br/>
+#### Research & scientific computing
 
-#### Hardware & edge computing
+<a href="https://jupyter.org/"><img height="38" src="https://cdn.simpleicons.org/jupyter/F37626" alt="Jupyter" title="Jupyter"/></a>
+<a href="https://www.latex-project.org/"><img height="38" src="https://skillicons.dev/icons?i=latex" alt="LaTeX" title="LaTeX"/></a>
+<a href="https://zenodo.org/"><img height="38" src="https://cdn.simpleicons.org/zenodo/1682D4" alt="Zenodo" title="Zenodo"/></a>
 
-<a href="https://www.raspberrypi.com/"><img src="https://skillicons.dev/icons?i=raspberrypi" height="43" alt="Raspberry Pi"/></a>
-<a href="https://www.arduino.cc/"><img src="https://skillicons.dev/icons?i=arduino" height="43" alt="Arduino"/></a>
-<a href="https://www.espressif.com/"><img src="https://cdn.simpleicons.org/espressif/E7352C" height="36" alt="ESP32"/></a>
+`OR-Tools` · `Astropy` · `SGP4` · `Benchmarking` · `Regression testing` · `State-space exploration`
 
-<sub>Raspberry Pi · Arduino · ESP32 · RTL-SDR · IoT · TinyML · Sensor fusion</sub>
+#### Currently exploring
 
-<br/>
+<a href="https://aws.amazon.com/"><img height="38" src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS"/></a>
+<a href="https://cloud.google.com/"><img height="38" src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud" title="Google Cloud"/></a>
+<a href="https://kubernetes.io/"><img height="38" src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" title="Kubernetes"/></a>
+<a href="https://developer.hashicorp.com/terraform"><img height="38" src="https://skillicons.dev/icons?i=terraform" alt="Terraform" title="Terraform"/></a>
+<a href="https://redis.io/"><img height="38" src="https://skillicons.dev/icons?i=redis" alt="Redis" title="Redis"/></a>
+<a href="https://kafka.apache.org/"><img height="38" src="https://skillicons.dev/icons?i=kafka" alt="Kafka" title="Kafka"/></a>
 
-#### Research & documentation
+`LangGraph` · `MCP` · `Distributed systems` · `Cloud security` · `Neo4j` · `Apache Spark`
 
-<a href="https://jupyter.org/"><img src="https://cdn.simpleicons.org/jupyter/F37626" height="36" alt="Jupyter"/></a>
-<a href="https://www.latex-project.org/"><img src="https://skillicons.dev/icons?i=latex" height="43" alt="LaTeX"/></a>
-<a href="https://zenodo.org/"><img src="https://cdn.simpleicons.org/zenodo/1682D4" height="36" alt="Zenodo"/></a>
+*Imported into curiosity, not necessarily production.*
 
-<sub>Jupyter · LaTeX · Zenodo · Experimental evaluation · Benchmarking · Regression testing · Reproducible research</sub>
-
-<br/>
-
-<details>
-<summary><b>~/stack/experimental — currently exploring</b></summary>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,kubernetes,terraform,redis,kafka&perline=6" alt="Cloud and distributed systems technologies"/>
-
-<br/>
-
-AWS · Google Cloud · Kubernetes · Terraform · Redis · Apache Kafka
-
-Also exploring LangGraph, MCP, Apache Spark, Neo4j, federated learning, distributed architectures and infrastructure as code.
-
-<sub>Installed in curiosity. Not necessarily installed in production.</sub>
-
-</details>
-
-<br/>
-
-## ❯ `ls ~/lab`
-
-<sub>Some ideas made it out of the notes app.</sub>
-
-<br/>
+## `> git log --projects`
 
 ### [OPAQRA](https://github.com/Aakash-SK-16/OPAQRA-research)
 
-**Resource-Owned Opaque Reference Architecture for Confidential AI Agent Workflows**
+**Compute without revealing.**
 
-What if an AI agent could complete an authorized task without ever receiving the confidential information behind it?
+A resource-owned opaque reference architecture investigating confidential AI agent workflows through ephemeral references, signed capabilities, protected computation and replay prevention.
 
-OPAQRA investigates that question through ephemeral opaque references, resource-owned computation, signed capabilities, reference rotation, replay protection and isolated execution.
+Evaluated through 240 recovery trials, 3,576 model states, 10,878 transitions and 360 timing experiments.
 
-The research includes local LLM integration, controlled recovery experiments, bounded state exploration, performance benchmarking and reproducible software validation.
-
-**Built with:** Python · FastAPI · Docker · Ollama · Qwen3 · Cryptography
+`Python` `FastAPI` `Docker` `Ollama` `Qwen3` `Cryptography`
 
 [Source code](https://github.com/Aakash-SK-16/OPAQRA-research) · [Research release](https://github.com/Aakash-SK-16/OPAQRA-research/releases/tag/v1.0.0-research.1) · [Software DOI](https://doi.org/10.5281/zenodo.24739259)
 
-<sub>Public research preprint and software. Not a peer-reviewed publication.</sub>
+<sub>Public research preprint and software release. Evaluation results apply to the tested experimental conditions; not a peer-reviewed publication.</sub>
 
-<br/>
+### [DTC Intelligent Bus Scheduling](https://github.com/Aakash-SK-16/dtc-intelligent-bus-scheduling)
+
+Making public transport schedules obey constraints instead of wishful thinking.
+
+Constraint-based optimization for bus scheduling, resource allocation and operational efficiency.
+
+`Python` `OR-Tools` `Data analysis` `Operations research`
 
 ### Cognitive LEO-PNT Receiver
 
-Because navigation shouldn't give up just because GNSS becomes unreliable.
+Because navigation shouldn't return a null result when GNSS becomes unreliable.
 
-Exploring opportunistic Low Earth Orbit satellite signals, Doppler observations, orbit propagation and state estimation for resilient positioning and navigation.
+Exploring opportunistic satellite signals, Doppler observations and state estimation for resilient positioning.
 
-**Built around:** Python · SGP4 · Astropy · EKF · RTL-SDR · Raspberry Pi
-
-Smart India Hackathon 2025 — Hardware Grand Finalist.
-
-<br/>
+`Python` `SGP4` `EKF` `RTL-SDR` `Raspberry Pi`
 
 ### DDoSGuard
 
-Teaching a network to distinguish a busy day from a very suspicious one.
+Not every traffic spike deserves a firewall panic attack.
 
-A network security project exploring traffic monitoring, anomaly detection, API-driven analysis and mitigation workflows.
+A network security project exploring traffic monitoring, anomaly detection and automated mitigation workflows.
 
-**Built with:** Python · Flask · Scapy · Docker · Database services
-
-<br/>
-
-### DTC Intelligent Bus Scheduling
-
-An interesting problem where traffic is both a transport issue and an optimization problem.
-
-Exploring constraint-based bus scheduling, resource allocation and operational efficiency using mathematical optimization.
-
-**Stack:** Python · Google OR-Tools · Data analysis
-
-<br/>
+`Python` `Flask` `Scapy` `Docker`
 
 ### Sentinel
 
-A full-stack dashboard prototype connecting frontend interfaces, backend services and persistent data.
+Connecting interfaces, backend services and databases into a unified dashboard prototype.
 
-**Built with:** React · Flask · PostgreSQL · Docker Compose
+`React` `Flask` `PostgreSQL` `Docker Compose`
 
-<br/>
+### Edge AI & voice activation
 
-<details>
-<summary><b>~/lab/misc — other experiments</b></summary>
+Exploring efficient inference on devices where memory and compute are not unlimited.
 
-<br/>
+`TensorFlow Lite` `TinyML` `Embedded systems`
 
-- Edge AI and low-latency voice activation
-- Resource-constrained machine learning
-- IoT and sensor-based automation
-- Secure energy management
-- Blockchain and data traceability
-- Controlled cybersecurity training environments
+## `> tail -f curiosity.log`
 
-</details>
+- Confidential computation and trustworthy AI agents.
+- Distributed execution, fault recovery and authorization.
+- Secure cloud infrastructure and automation.
+- Resilient satellite positioning and edge intelligence.
+- Mathematical optimization for real-world systems.
 
-<br/>
+## `> git log --milestones`
 
-[Browse all repositories →](https://github.com/Aakash-SK-16?tab=repositories)
-
-<br/>
-
-## ❯ `tail -f curiosity.log`
-
-Things currently occupying unnecessary amounts of space in my brain:
-
-- AI agents that can reason without becoming privacy liabilities.
-- Security architectures that prevent problems instead of merely detecting them.
-- Distributed systems that recover gracefully when something inevitably fails.
-- Cloud infrastructure that is secure without becoming impossible to maintain.
-- Applied machine learning beyond conventional chatbot applications.
-- Satellite positioning, efficient inference and intelligent embedded systems.
-
-```text
-[INFO]  Learning in progress.
-[WARN]  Documentation rabbit hole detected.
-[INFO]  Another prototype has entered the queue.
-```
-
-<br/>
-
-## ❯ `git log --highlights`
-
-- **2026** — Published OPAQRA as a research preprint with an accompanying public software release.
-- **2026** — Distinction in K7 Academy's Cybersecurity Workshop & Assessment, UmagineTN.
-- **2025** — Smart India Hackathon Hardware Grand Finalist, Team Nexovate.
+- **2026** — OPAQRA research preprint and public software release.
+- **2026** — K7 Academy Cybersecurity Workshop & Assessment, Distinction.
+- **2025** — Smart India Hackathon, Hardware Grand Finalist, Team Nexovate.
 - **Blockocast 2.0** — First Prize, SVCT Blockchain Club.
 
-<details>
-<summary><b>cat certificates.txt</b></summary>
+## `> cat certificates.txt`
 
-<br/>
+| Issuer | Credential |
+| :--- | :--- |
+| Google | Cybersecurity Professional Certificate |
+| Google | AI Essentials Specialization |
+| IBM | Artificial Intelligence Fundamentals |
+| IBM | Getting Started with Artificial Intelligence |
+| Udemy | Master Java, Python, C & C++ |
 
-- Google — Cybersecurity Professional Certificate
-- Google — AI Essentials Specialization
-- IBM — Artificial Intelligence Fundamentals
-- IBM — Getting Started with Artificial Intelligence
-- Udemy — Master Java, Python, C and C++
+## `> ping`
 
-</details>
-
-<br/>
-
-## ❯ `ping me`
-
-Open to research collaborations, software engineering opportunities, interesting technical discussions and problems that don't have an obvious answer yet.
-
-<a href="https://www.linkedin.com/in/aakash-sk-0a5608328/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="Connect on LinkedIn"/>
-</a>
-<a href="mailto:skaakash.cv@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_hello-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Send an email"/>
-</a>
-
-<br/><br/>
+Open to internships, research collaborations, software engineering opportunities and interesting problems worth investigating.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:67E8F9,50:C4B5FD,100:F0ABFC" width="85%" alt="Aurora gradient"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:67E8F9,50:C4B5FD,100:F0ABFC" width="100%" alt="Gradient divider"/>
 
-<br/><br/>
-
-<sub>Read the docs. Question the defaults. Measure before claiming.</sub>
-
-<br/>
-
-<sub>$ exit — curiosity remains a background process.</sub>
-
-<br/><br/>
-
-</div>
-EOFcat > README.md <<'EOF'
-<div align="center">
-
-<img src="./assets/aurora.svg" width="100%" alt="Aakash SK — Cybersecurity, AI and Software Systems"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1400&color=A5B4FC&center=true&vCenter=true&width=650&lines=Building+systems.+Questioning+assumptions.;Interested+in+what+happens+under+the+hood.;Making+AI+useful+without+making+privacy+optional.;It+works+on+my+machine.+Now+let's+make+it+reproducible." alt="Animated introduction"/>
-
-<br/>
-
-<a href="https://github.com/Aakash-SK-16">
-  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/aakash-sk-0a5608328/">
-  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-</a>
-<a href="mailto:skaakash.cv@gmail.com">
-  <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"/>
-</a>
-<a href="https://doi.org/10.5281/zenodo.24739259">
-  <img src="https://img.shields.io/badge/Research-161B22?style=flat-square&logo=zenodo&logoColor=38BDF8" alt="Research"/>
-</a>
-
-</div>
-
-<br/>
-
-## ❯ `whoami`
-
-Hey, I'm **Aakash SK** — a Computer Science undergraduate specialising in Cybersecurity at Sri Venkateswaraa College of Technology.
-
-I enjoy understanding systems beyond their interfaces. Whether it's an AI agent handling confidential information, a network behaving suspiciously, or a satellite signal trying to make itself useful, I'm usually interested in what happens underneath.
-
-My interests sit somewhere between **cybersecurity, artificial intelligence, software engineering, cloud computing and applied research.**
-
-I like building things that solve actual problems, experimenting with unfamiliar technologies, and occasionally discovering that the bug was in the documentation I didn't read.
-
-```text
-$ cat /etc/aakash
-
-interests    : Cybersecurity, Agentic AI, Software Systems
-               Distributed Computing, Cloud, Applied Research
-
-approach     : Understand → Build → Test → Repeat
-
-environment  : macOS, Linux, Terminal, Docker
-
-curiosity    : enabled
-assumptions  : subject to verification
-coffee       : optional dependency
-```
-
-<br/>
-
-## ❯ `ls ~/stack`
-
-<sub>Things I've built with, experimented with, or spent questionable amounts of time debugging.</sub>
-
-<br/>
-
-#### Programming languages
-
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" height="43" alt="Python"/></a>
-<a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" height="43" alt="C"/></a>
-<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="43" alt="C++"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="43" alt="JavaScript"/></a>
-<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" height="43" alt="Java"/></a>
-<a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" height="43" alt="Bash"/></a>
-
-<sub>Python · C · C++ · JavaScript · Java · Bash · SQL</sub>
-
-<br/>
-
-#### Frontend
-
-<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="43" alt="React"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="43" alt="HTML"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="43" alt="CSS"/></a>
-<a href="https://mui.com/"><img src="https://skillicons.dev/icons?i=materialui" height="43" alt="Material UI"/></a>
-
-<sub>React · HTML · CSS · Material UI</sub>
-
-<br/>
-
-#### Backend & databases
-
-<a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" height="43" alt="FastAPI"/></a>
-<a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" height="43" alt="Flask"/></a>
-<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="43" alt="PostgreSQL"/></a>
-<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="43" alt="MySQL"/></a>
-<a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" height="43" alt="SQLite"/></a>
-<a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" height="43" alt="Postman"/></a>
-
-<sub>FastAPI · Flask · PostgreSQL · MySQL · SQLite · REST APIs · Uvicorn</sub>
-
-<br/>
-
-#### AI & scientific computing
-
-<a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow" height="43" alt="TensorFlow"/></a>
-<a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn" height="43" alt="Scikit-learn"/></a>
-<a href="https://keras.io/"><img src="https://cdn.simpleicons.org/keras/D00000" height="36" alt="Keras"/></a>
-<a href="https://numpy.org/"><img src="https://cdn.simpleicons.org/numpy/4D77CF" height="36" alt="NumPy"/></a>
-<a href="https://pandas.pydata.org/"><img src="https://cdn.simpleicons.org/pandas/9B8ADB" height="36" alt="Pandas"/></a>
-<a href="https://ollama.com/"><img src="https://cdn.simpleicons.org/ollama/8B949E" height="36" alt="Ollama"/></a>
-
-<sub>TensorFlow · Keras · Scikit-learn · NumPy · Pandas · Ollama · Qwen3 · ONNX · TensorFlow Lite</sub>
-
-<br/>
-
-#### DevOps & environments
-
-<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="43" alt="Docker"/></a>
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="43" alt="Git"/></a>
-<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="43" alt="GitHub"/></a>
-<a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" height="43" alt="GitHub Actions"/></a>
-<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" height="43" alt="Linux"/></a>
-<a href="https://www.apple.com/macos/"><img src="https://skillicons.dev/icons?i=apple" height="43" alt="macOS"/></a>
-<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="43" alt="VS Code"/></a>
-
-<sub>Docker · Docker Compose · Git · GitHub · GitHub Actions · Linux · macOS · VS Code</sub>
-
-<br/>
-
-#### Cybersecurity & networking
-
-<a href="https://www.kali.org/"><img src="https://skillicons.dev/icons?i=kali" height="43" alt="Kali Linux"/></a>
-<a href="https://www.wireshark.org/"><img src="https://cdn.simpleicons.org/wireshark/1679A7" height="36" alt="Wireshark"/></a>
-<a href="https://www.virtualbox.org/"><img src="https://cdn.simpleicons.org/virtualbox/4389C7" height="36" alt="VirtualBox"/></a>
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py" height="43" alt="Python security automation"/></a>
-
-<sub>Network security · Packet analysis · Scapy · Threat detection · Cryptography · Security automation · Privacy engineering</sub>
-
-<br/>
-
-#### Hardware & edge computing
-
-<a href="https://www.raspberrypi.com/"><img src="https://skillicons.dev/icons?i=raspberrypi" height="43" alt="Raspberry Pi"/></a>
-<a href="https://www.arduino.cc/"><img src="https://skillicons.dev/icons?i=arduino" height="43" alt="Arduino"/></a>
-<a href="https://www.espressif.com/"><img src="https://cdn.simpleicons.org/espressif/E7352C" height="36" alt="ESP32"/></a>
-
-<sub>Raspberry Pi · Arduino · ESP32 · RTL-SDR · IoT · TinyML · Sensor fusion</sub>
-
-<br/>
-
-#### Research & documentation
-
-<a href="https://jupyter.org/"><img src="https://cdn.simpleicons.org/jupyter/F37626" height="36" alt="Jupyter"/></a>
-<a href="https://www.latex-project.org/"><img src="https://skillicons.dev/icons?i=latex" height="43" alt="LaTeX"/></a>
-<a href="https://zenodo.org/"><img src="https://cdn.simpleicons.org/zenodo/1682D4" height="36" alt="Zenodo"/></a>
-
-<sub>Jupyter · LaTeX · Zenodo · Experimental evaluation · Benchmarking · Regression testing · Reproducible research</sub>
-
-<br/>
-
-<details>
-<summary><b>~/stack/experimental — currently exploring</b></summary>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,kubernetes,terraform,redis,kafka&perline=6" alt="Cloud and distributed systems technologies"/>
-
-<br/>
-
-AWS · Google Cloud · Kubernetes · Terraform · Redis · Apache Kafka
-
-Also exploring LangGraph, MCP, Apache Spark, Neo4j, federated learning, distributed architectures and infrastructure as code.
-
-<sub>Installed in curiosity. Not necessarily installed in production.</sub>
-
-</details>
-
-<br/>
-
-## ❯ `ls ~/lab`
-
-<sub>Some ideas made it out of the notes app.</sub>
-
-<br/>
-
-### [OPAQRA](https://github.com/Aakash-SK-16/OPAQRA-research)
-
-**Resource-Owned Opaque Reference Architecture for Confidential AI Agent Workflows**
-
-What if an AI agent could complete an authorized task without ever receiving the confidential information behind it?
-
-OPAQRA investigates that question through ephemeral opaque references, resource-owned computation, signed capabilities, reference rotation, replay protection and isolated execution.
-
-The research includes local LLM integration, controlled recovery experiments, bounded state exploration, performance benchmarking and reproducible software validation.
-
-**Built with:** Python · FastAPI · Docker · Ollama · Qwen3 · Cryptography
-
-[Source code](https://github.com/Aakash-SK-16/OPAQRA-research) · [Research release](https://github.com/Aakash-SK-16/OPAQRA-research/releases/tag/v1.0.0-research.1) · [Software DOI](https://doi.org/10.5281/zenodo.24739259)
-
-<sub>Public research preprint and software. Not a peer-reviewed publication.</sub>
-
-<br/>
-
-### Cognitive LEO-PNT Receiver
-
-Because navigation shouldn't give up just because GNSS becomes unreliable.
-
-Exploring opportunistic Low Earth Orbit satellite signals, Doppler observations, orbit propagation and state estimation for resilient positioning and navigation.
-
-**Built around:** Python · SGP4 · Astropy · EKF · RTL-SDR · Raspberry Pi
-
-Smart India Hackathon 2025 — Hardware Grand Finalist.
-
-<br/>
-
-### DDoSGuard
-
-Teaching a network to distinguish a busy day from a very suspicious one.
-
-A network security project exploring traffic monitoring, anomaly detection, API-driven analysis and mitigation workflows.
-
-**Built with:** Python · Flask · Scapy · Docker · Database services
-
-<br/>
-
-### DTC Intelligent Bus Scheduling
-
-An interesting problem where traffic is both a transport issue and an optimization problem.
-
-Exploring constraint-based bus scheduling, resource allocation and operational efficiency using mathematical optimization.
-
-**Stack:** Python · Google OR-Tools · Data analysis
-
-<br/>
-
-### Sentinel
-
-A full-stack dashboard prototype connecting frontend interfaces, backend services and persistent data.
-
-**Built with:** React · Flask · PostgreSQL · Docker Compose
-
-<br/>
-
-<details>
-<summary><b>~/lab/misc — other experiments</b></summary>
-
-<br/>
-
-- Edge AI and low-latency voice activation
-- Resource-constrained machine learning
-- IoT and sensor-based automation
-- Secure energy management
-- Blockchain and data traceability
-- Controlled cybersecurity training environments
-
-</details>
-
-<br/>
-
-[Browse all repositories →](https://github.com/Aakash-SK-16?tab=repositories)
-
-<br/>
-
-## ❯ `tail -f curiosity.log`
-
-Things currently occupying unnecessary amounts of space in my brain:
-
-- AI agents that can reason without becoming privacy liabilities.
-- Security architectures that prevent problems instead of merely detecting them.
-- Distributed systems that recover gracefully when something inevitably fails.
-- Cloud infrastructure that is secure without becoming impossible to maintain.
-- Applied machine learning beyond conventional chatbot applications.
-- Satellite positioning, efficient inference and intelligent embedded systems.
-
-```text
-[INFO]  Learning in progress.
-[WARN]  Documentation rabbit hole detected.
-[INFO]  Another prototype has entered the queue.
-```
-
-<br/>
-
-## ❯ `git log --highlights`
-
-- **2026** — Published OPAQRA as a research preprint with an accompanying public software release.
-- **2026** — Distinction in K7 Academy's Cybersecurity Workshop & Assessment, UmagineTN.
-- **2025** — Smart India Hackathon Hardware Grand Finalist, Team Nexovate.
-- **Blockocast 2.0** — First Prize, SVCT Blockchain Club.
-
-<details>
-<summary><b>cat certificates.txt</b></summary>
-
-<br/>
-
-- Google — Cybersecurity Professional Certificate
-- Google — AI Essentials Specialization
-- IBM — Artificial Intelligence Fundamentals
-- IBM — Getting Started with Artificial Intelligence
-- Udemy — Master Java, Python, C and C++
-
-</details>
-
-<br/>
-
-## ❯ `ping me`
-
-Open to research collaborations, software engineering opportunities, interesting technical discussions and problems that don't have an obvious answer yet.
-
-<a href="https://www.linkedin.com/in/aakash-sk-0a5608328/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="Connect on LinkedIn"/>
-</a>
-<a href="mailto:skaakash.cv@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_hello-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Send an email"/>
-</a>
-
-<br/><br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:67E8F9,50:C4B5FD,100:F0ABFC" width="85%" alt="Aurora gradient"/>
-
-<br/><br/>
-
-<sub>Read the docs. Question the defaults. Measure before claiming.</sub>
-
-<br/>
-
-<sub>$ exit — curiosity remains a background process.</sub>
-
-<br/><br/>
+<sub>Trust the evidence. Verify the assumptions. Commit the changes.</sub>
 
 </div>
